@@ -7,5 +7,5 @@
 ![data-classes.png](https://raw.githubusercontent.com/adessoAG/GitChecker/master/docs/data-classes.png)
 
 ## Logic classes
-[https://raw.githubusercontent.com/adessoAG/GitChecker/7c4392e172a142f7423ea997c0243265052a8ab3/docs/logic-classes.svg](Diagram Link)
+[Diagram Link](https://raw.githubusercontent.com/adessoAG/GitChecker/7c4392e172a142f7423ea997c0243265052a8ab3/docs/logic-classes.svg)
 ![logic-classes.svg](https://raw.githubusercontent.com/adessoAG/GitChecker/7c4392e172a142f7423ea997c0243265052a8ab3/docs/logic-classes.svg)
